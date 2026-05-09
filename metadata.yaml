@@ -1,0 +1,22 @@
+name: astrbot_plugin_external_gateway
+display_name: External Gateway
+short_desc: Forward AstrBot messages to an external HTTP agent runtime.
+desc: Forward AstrBot chat events to an external HTTP gateway and send the response back to chat.
+author: emptyinkpot
+version: 0.1.0
+repo: https://github.com/emptyinkpot/astrbot_plugin_external_gateway
+support_platforms:
+  - aiocqhttp
+  - qq_official
+  - telegram
+  - discord
+  - slack
+  - kook
+  - satori
+  - misskey
+  - line
+  - lark
+  - dingtalk
+  - wecom
+  - weixin_official_account
+astrbot_version: ">=4.16,<5"
